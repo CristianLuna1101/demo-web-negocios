@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>El Ventero · Ciudad Real · Prototipo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-heading: 'Playfair Display', ui-sans-serif, system-ui, sans-serif;
+      --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+      --color-brand-bg: #0C0A09;
+      --color-brand-surface: #1C1917;
+      --color-brand-text: #F5F5F4;
+      --color-brand-primary: #EF4444;
+      --color-brand-secondary: #FACC15;
+      --color-brand-on-primary: #FFFFFF;
+    }
+  </style>
+  <style>
+    :root {
+      --biz-primary: #EF4444;
+      --biz-on-primary: #FFFFFF;
+      --biz-surface: #1C1917;
+      --biz-text: #F5F5F4;
+    }
+    body { margin: 0; background: #0C0A09; color: #F5F5F4; font-family: 'Inter', system-ui, sans-serif; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', system-ui, sans-serif; }
+    .bdr-banner { position: sticky; top: 0; z-index: 9990; background: #111; color: #fde68a; text-align: center; font: 600 12px/1.4 system-ui, sans-serif; letter-spacing: .02em; padding: 8px 12px; }
+  </style>
+</head>
+<body>
+  <div class="bdr-banner" role="note">PROTOTIPO PRIVADO DE DEMOSTRACIÓN · Web no oficial creada exclusivamente para valoración comercial</div>
+<main class="font-body bg-brand-bg text-brand-text">
+  <section class="flex flex-col md:flex-row min-h-[88vh]">
+    <div class="md:w-1/2 flex flex-col justify-center px-6 md:px-16 py-20">
+      <p class="uppercase tracking-[0.3em] text-sm text-brand-secondary">Plaza Mayor, 8 · Ciudad Real</p>
+      <h1 class="font-heading italic text-6xl md:text-8xl mt-6 leading-none">El Ventero</h1>
+      <p class="mt-8 text-xl max-w-md text-brand-text/80">Cocina manchega en plena Plaza Mayor. Para sentarse sin prisa, pedir algo de la tierra y ver pasar la plaza.</p>
+      <a href="#reserva" class="mt-10 self-start bg-brand-primary text-brand-on-primary font-semibold text-lg px-8 py-4 rounded">Reservar mesa</a>
+    </div>
+    <div class="md:w-1/2"><img src="https://pixabay.com/get/g1f9d613d9f988c6241c775b249eadaa88d1e4a4a79e1f79284283b6cb8e5792a0845f88b62d34f964d6583c40b2e1a2928f0fabc7eb81362b3008fd7ae8e919b_1280.jpg" alt="Platos de cocina servidos en la mesa de un restaurante" loading="lazy" class="w-full h-96 md:h-full object-cover"></div>
+  </section>
+
+  <section class="bg-brand-text text-brand-bg flex flex-col md:flex-row-reverse">
+    <div class="md:w-1/2"><img src="https://pixabay.com/get/g9af362abecb5c4fb817a73f928de7eb6f55adae6a659f2e1d7b5fc73f910b7a82526b2feb2548c9b59709131afd742f92ad11a06854519601338eca632cabe73_1280.jpg" alt="Comida recién preparada lista para servir" loading="lazy" class="w-full h-96 md:h-full object-cover"></div>
+    <div class="md:w-1/2 px-6 md:px-16 py-20">
+      <h2 class="font-heading text-5xl md:text-7xl leading-none">La mesa</h2>
+      <div class="mt-12 space-y-10">
+        <div><h3 class="font-heading text-3xl">Comidas y cenas</h3><p class="mt-2 text-lg opacity-75">Cocina de raíz manchega para comer o cenar con calma.</p></div>
+        <div><h3 class="font-heading text-3xl">Tapeo en la plaza</h3><p class="mt-2 text-lg opacity-75">Para tomar algo en el centro de la ciudad.</p></div>
+        <div><h3 class="font-heading text-3xl">Grupos y celebraciones</h3><p class="mt-2 text-lg opacity-75">Amigos, familia o empresa: dinos cuántos sois y lo organizamos.</p></div>
+      </div>
+      <a href="#reserva" class="inline-block mt-12 bg-brand-primary text-brand-on-primary font-semibold px-8 py-4 rounded">Pedir mesa</a>
+    </div>
+  </section>
+
+  <section class="flex flex-col md:flex-row">
+    <div class="md:w-1/2"><img src="https://pixabay.com/get/g2bc72e3fc9b2fede5254d48530a9570636f559437a1fcccd2f0a3da7558ad9537ed63803192225aebacc4e869f78b36db2e5c01fde42966eb08018b022240511_1280.jpg" alt="Ambiente de un comedor de restaurante" loading="lazy" class="w-full h-96 md:h-full object-cover"></div>
+    <div class="md:w-1/2 px-6 md:px-16 py-20">
+      <h2 class="font-heading text-5xl md:text-7xl leading-none">Por qué venir</h2>
+      <ol class="mt-12 space-y-8">
+        <li class="flex gap-6 items-baseline"><span class="font-heading text-6xl text-brand-primary">1</span><p class="text-xl">En la Plaza Mayor, el corazón de Ciudad Real.</p></li>
+        <li class="flex gap-6 items-baseline"><span class="font-heading text-6xl text-brand-primary">2</span><p class="text-xl">Cocina de la tierra, sin complicaciones.</p></li>
+        <li class="flex gap-6 items-baseline"><span class="font-heading text-6xl text-brand-primary">3</span><p class="text-xl">Ambiente para alargar la sobremesa.</p></li>
+      </ol>
+      <a href="#reserva" class="inline-block mt-12 bg-brand-primary text-brand-on-primary font-semibold px-8 py-4 rounded">Reservar</a>
+    </div>
+  </section>
+
+  <section class="bg-brand-text text-brand-bg px-6 md:px-16 py-24">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="font-heading text-5xl md:text-7xl leading-none">Reserva a cualquier hora</h2>
+      <p class="mt-8 text-xl max-w-2xl opacity-80">En pleno servicio el teléfono no siempre se puede coger. Con la reserva online pides mesa en un minuto, de día o de noche, y el asistente resuelve al momento dudas como si conviene reservar, si hay sitio para grupos o cómo llegar.</p>
+      <div class="mt-12 grid md:grid-cols-2 gap-10">
+        <div><span class="font-heading text-7xl text-brand-primary">24 h</span><p class="mt-2 text-lg">para solicitar tu mesa online</p></div>
+        <div><span class="font-heading text-7xl text-brand-primary">0</span><p class="mt-2 text-lg">llamadas para resolver las dudas frecuentes</p></div>
+      </div>
+      <a href="#reserva" class="inline-block mt-12 bg-brand-primary text-brand-on-primary font-semibold px-8 py-4 rounded">Reservar ahora</a>
+    </div>
+  </section>
+
+  <section class="px-6 md:px-16 py-24 grid md:grid-cols-2 gap-14">
+    <div>
+      <h2 class="font-heading text-5xl md:text-6xl">Dónde estamos</h2>
+      <p class="mt-8 text-2xl">Plaza Mayor, 8<br>Ciudad Real</p>
+      <p class="mt-6 text-lg">Teléfono: <a href="tel:+34926216588" class="text-brand-secondary underline">926 21 65 88</a></p>
+      <p class="mt-4 text-brand-text/70">Para conocer el horario de cocina, llámanos o pregunta al asistente.</p>
+    </div>
+    <div id="reserva" class="bg-brand-surface rounded-lg p-8 border border-brand-text/10">
+      <h2 class="font-heading text-4xl">Reserva tu mesa</h2>
+      <form data-booking-form class="mt-8 grid gap-5">
+        <div class="flex flex-col gap-2">
+          <label for="nombre" class="text-sm font-semibold">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required class="w-full bg-brand-bg border border-brand-text/20 text-brand-text px-4 py-3 rounded focus:outline-none focus:border-brand-primary">
+        </div>
+        <div class="flex flex-col gap-2">
+          <label for="servicio" class="text-sm font-semibold">¿Qué te apetece?</label>
+          <select id="servicio" name="servicio" class="w-full bg-brand-bg border border-brand-text/20 text-brand-text px-4 py-3 rounded focus:outline-none focus:border-brand-primary"><option>Comida</option><option>Cena</option><option>Grupo o celebración</option></select>
+        </div>
+        <div class="flex flex-col gap-2">
+          <label for="fecha" class="text-sm font-semibold">Fecha</label>
+          <input id="fecha" name="fecha" type="date" class="w-full bg-brand-bg border border-brand-text/20 text-brand-text px-4 py-3 rounded focus:outline-none focus:border-brand-primary">
+        </div>
+        <div class="flex flex-col gap-2">
+          <label for="comentario" class="text-sm font-semibold">Número de personas y comentarios</label>
+          <textarea id="comentario" name="comentario" rows="4" class="w-full bg-brand-bg border border-brand-text/20 text-brand-text px-4 py-3 rounded focus:outline-none focus:border-brand-primary"></textarea>
+        </div>
+        <button type="submit" class="bg-brand-primary text-brand-on-primary font-semibold text-lg px-8 py-4 rounded">Solicitar reserva</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="bdr-legal" style="background:#0b0b0c;color:#d4d4d8;font:13px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;padding:32px 20px 110px">
+  <div style="max-width:960px;margin:0 auto">
+    <p style="margin:0 0 12px">Prototipo privado de demostración de una posible web para «El Ventero». No es la web oficial del negocio ni está afiliado a él. Los textos se han generado con ayuda de inteligencia artificial.</p>
+    <details style="margin:8px 0"><summary style="cursor:pointer;font-weight:600">Aviso Legal</summary>
+      <p>Titular del sitio: [Titular pendiente de configurar] · NIF: [NIF pendiente de configurar] · Contacto: [email de contacto pendiente de configurar].</p>
+      <p>Este sitio es un prototipo creado exclusivamente para valoración comercial por parte de «El Ventero». Los nombres y marcas pertenecen a sus respectivos titulares. Si eres el titular del negocio y quieres que se retire, escribe a [email de contacto pendiente de configurar] y lo eliminaremos.</p>
+      <p>Datos del negocio procedentes de fuentes públicas: © colaboradores de OpenStreetMap (licencia ODbL). Fotografías: Pexels u otros bancos de imágenes libres.</p>
+    </details>
+    <details style="margin:8px 0"><summary style="cursor:pointer;font-weight:600">Política de Privacidad</summary>
+      <p>Este prototipo no recoge, guarda ni envía a nuestros servidores ningún dato de los visitantes. El formulario y el asistente solo preparan un mensaje que se abre en WhatsApp en tu propio dispositivo; nada se envía si no lo confirmas tú en WhatsApp.</p>
+      <p>Responsable: [Titular pendiente de configurar]. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad en [email de contacto pendiente de configurar], y reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+    </details>
+    <details style="margin:8px 0"><summary style="cursor:pointer;font-weight:600">Política de Cookies (sin rastreo)</summary>
+      <p>Este sitio no instala cookies ni usa almacenamiento local, analítica ni píxeles de seguimiento. Para mostrar el diseño se cargan la librería de estilos Tailwind CSS (cdn.jsdelivr.net) y las tipografías de Google Fonts (fonts.googleapis.com); al cargarlas, tu navegador comunica tu dirección IP a esos proveedores.</p>
+    </details>
+    <p style="margin:16px 0 0;opacity:.7">El asistente de esta página es un sistema automatizado (IA), según el art. 50 del Reglamento (UE) 2024/1689 de Inteligencia Artificial.</p>
+  </div>
+</footer>
+  <script id="biz-data" type="application/json">{"phone":"+34926216588","whatsappMessage":"Hola, quería reservar mesa en El Ventero.","faqs":[{"q":"¿Dónde estáis?","a":"En la Plaza Mayor, 8, en pleno centro de Ciudad Real."},{"q":"¿Cómo reservo mesa?","a":"Desde el formulario de esta web, a cualquier hora, o llamando al 926 21 65 88."},{"q":"¿Es necesario reservar?","a":"Te lo recomendamos sobre todo los fines de semana y para grupos, así nos aseguramos de tener sitio para vosotros."},{"q":"¿Aceptáis grupos y celebraciones?","a":"Sí. Indícanos en la reserva cuántas personas sois y el motivo, y te confirmamos disponibilidad."},{"q":"¿Cuál es el horario?","a":"Para confirmar el horario de cocina del día, lo mejor es llamarnos al 926 21 65 88."},{"q":"¿Tenéis opciones para alergias o intolerancias?","a":"Coméntalo al reservar o al llegar y el equipo te indicará qué platos son adecuados."}],"emailHook":"He diseñado un prototipo de web para El Ventero con fotos a pantalla completa, tipografía clásica y un botón de reserva en cada bloque, pensado para quien pasa por la Plaza Mayor y busca mesa desde el móvil.","automationPitch":"Las reservas llegarían por escrito con fecha, número de personas y comentarios, aunque nadie pueda coger el teléfono en mitad del servicio. El asistente responde solo a lo que más se pregunta (dónde estáis, si hace falta reservar, si aceptáis grupos) y libera al equipo para atender las mesas."}</script>
+  <script src="./assets/runtime.js" defer></script>
+</body>
+</html>
